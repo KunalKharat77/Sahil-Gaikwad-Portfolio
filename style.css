@@ -5185,3 +5185,348 @@ body.dark .hero-grid {
     }
 
 }
+
+
+/* =========================================================
+   CERTIFICATIONS & EXTRACURRICULAR
+========================================================= */
+
+.credentials-intro {
+    max-width: 600px;
+    margin-top: 18px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* SUBHEADINGS */
+
+.credentials-subheading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+}
+
+.credentials-subheading h3 {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    margin-top: 7px;
+    letter-spacing: -0.04em;
+}
+
+.credentials-subheading > i {
+    font-size: 25px;
+    color: var(--accent);
+}
+
+.credentials-label {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+}
+
+
+/* CERTIFICATIONS GRID */
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.credential-card {
+    position: relative;
+    padding: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.credential-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+}
+
+.credential-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.credential-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: rgba(216, 137, 31, 0.12);
+    color: var(--accent);
+    font-size: 20px;
+}
+
+.credential-type {
+    padding: 7px 12px;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.credential-issuer {
+    display: block;
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    line-height: 1.6;
+}
+
+.credential-content h4 {
+    max-width: 400px;
+    min-height: 65px;
+    margin-top: 12px;
+    font-family: var(--font-heading);
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.credential-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 17px;
+    border-top: 1px solid var(--border);
+}
+
+.credential-result span {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.credential-result strong {
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-size: 23px;
+}
+
+
+/* EXTRACURRICULAR */
+
+.extracurricular-heading {
+    margin-top: 85px;
+}
+
+.extracurricular-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.extra-card {
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.extra-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+}
+
+.extra-icon {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    background: rgba(216, 137, 31, 0.12);
+    color: var(--accent);
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.extra-card h4 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.extra-card p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.extra-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.extra-tags span {
+    padding: 7px 10px;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .extracurricular-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .certifications-grid,
+    .extracurricular-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .credential-card,
+    .extra-card {
+        padding: 24px;
+    }
+
+    .credential-content h4 {
+        min-height: auto;
+    }
+
+    .credentials-subheading h3 {
+        font-size: 23px;
+    }
+
+    .extracurricular-heading {
+        margin-top: 60px;
+    }
+
+}
+
+
+/* =========================================================
+   CERTIFICATE CARDS & BUTTONS
+========================================================= */
+
+.certifications-grid {
+    gap: 18px;
+}
+
+.credential-card {
+    padding: 22px;
+    transition: var(--transition);
+}
+
+.credential-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+}
+
+.credential-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.credential-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+}
+
+.credential-type {
+    padding: 6px 10px;
+    font-size: 9px;
+}
+
+.credential-issuer {
+    font-size: 8px;
+}
+
+.credential-content h4 {
+    min-height: 48px;
+    margin-top: 9px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.credential-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.credential-result strong {
+    font-size: 20px;
+}
+
+
+/* CERTIFICATE BUTTON */
+
+.credential-actions {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 13px;
+    border-top: 1px solid var(--border);
+}
+
+.credential-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 13px;
+    font-size: 10px;
+    font-weight: 700;
+    transition: var(--transition);
+    background: var(--text);
+    color: var(--bg);
+    border: 1px solid var(--text);
+}
+
+.credential-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.credential-btn i {
+    font-size: 12px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .credential-card {
+        padding: 20px;
+    }
+
+    .credential-content h4 {
+        min-height: auto;
+        font-size: 16px;
+    }
+
+}
